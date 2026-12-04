@@ -45,4 +45,4 @@ python case1.py
 - `students.csv` - исходный журнал событий;
 - `anomalies.csv` - найденные отклонения;
 - `report.pdf` - отчёт по решению;
-- `dataset_description.md` - описание исходного журнала.
+- `README.md` - описание исходного журнала.
