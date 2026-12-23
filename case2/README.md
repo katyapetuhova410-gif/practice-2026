@@ -62,4 +62,3 @@ python case2.py
 - `student_transitions.csv` — список уникальных пар соседних действий.
 - `transition_frequencies.csv` — частота переходов и число заявок с каждым переходом.
 - `report2.pdf` — итоговый отчёт со схемой процесса.
-- `report2.tex` — исходный LaTeX отчёта.
